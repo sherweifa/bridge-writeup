@@ -1,0 +1,47 @@
+\newcommand{\spade}{\ensuremath{\spadesuit}}
+\newcommand{\heart}{\textcolor{red}{\ensuremath{\heartsuit}}}
+\renewcommand{\diamond}{\textcolor{red}{\ensuremath{\diamondsuit}}}
+\newcommand{\club}{\ensuremath{\clubsuit}}
+
+% 竖向排列花色的命令
+\newcommand{\verticalhand}[4]{%
+    \begin{tabular}{l}
+    \spade\ #1 \\
+    \heart\ #2 \\
+    \diamond\ #3 \\
+    \club\ #4 \\
+    \end{tabular}%
+}
+
+\newcommand{\bridge}[8]%N,E,S,W,局况,定约,庄家,首攻
+{
+    \begin{center}
+    \begin{tikzpicture}[scale=0.7]
+        % 牌桌
+        \draw[fill=orange!20, rounded corners=5pt] (0,0) rectangle (4,4);
+        \draw (2,2) node {\textbf{#5}};
+        
+        % 北家 - 竖向排列花色
+        \node[draw, fill=blue!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (2,7) 
+            {\textbf{N} \\ \footnotesize #1};
+        
+        % 东家 - 竖向排列花色
+        \node[draw, fill=red!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (7,2) 
+            {\textbf{E} \\ \footnotesize #2};
+        
+        % 南家 - 竖向排列花色
+        \node[draw, fill=green!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (2,-3) 
+            {\textbf{S} \\ \footnotesize #3};
+        
+        % 西家 - 竖向排列花色
+        \node[draw, fill=yellow!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (-3,2) 
+            {\textbf{W} \\ \footnotesize #4};
+        
+        % 移除了所有箭头
+        
+        % 信息
+        \node[draw, fill=white, rounded corners=3pt, align=center] at (2,-5.5) 
+            {\footnotesize \textbf{定约: #6} \quad \textbf{庄家: #7} \quad \textbf{首攻: #8}};
+    \end{tikzpicture}
+    \end{center}
+}

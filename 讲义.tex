@@ -1,0 +1,224 @@
+% !TEX program = xelatex
+% 指定本文档使用 xelatex 编译，部分编辑器支持读取此选项来决定调用的编译器
+% 已知支持的编辑器有 texstudio, vim + vimtex, vscode + latex-workshop (需要手动打开选项来支持)
+% 本文档编写于 2022 年 9 月 13 日，使用 TeXLive 2022 编译通过
+% 请使用不低于 2021 版的 TeXLive (在苹果系统上可以是 MacTeX) 编译此文档
+% 其它编译器不保证编译效果的正确性，不要使用早已过时并且存在许多 bug 的 CTeX 套装
+
+%==============================%
+%   清华大学求真书院讲义模板   %
+%   清华大学求真书院版权所有   %
+%==============================%
+\documentclass[UTF8,oneside,11pt]{ctexart}
+                               % 使用 ctex 宏包中的 book 文档类
+                               % UTF8 指定文件编码
+                               % oneside 指定书籍为单开页 (防止多余的空白页出现)
+                               % 字体设置为方正字体套装，字号设置为11点
+                               % 方正字体包附于 fonts 文件夹内，请自行安装
+\usepackage{amsmath}           % AMS 的主包
+\usepackage{amssymb}           % AMS 符号包，会自动加载 amsfonts
+\usepackage{latexsym}          % 几个额外的特殊符号，包括 \Box
+\usepackage{mathrsfs}          % \mathscr 字体样式
+\usepackage{amsthm}            % AMS 的定理环境
+\usepackage{mathtools}         % 一些额外的数学环境功能，包括 \dfrac
+\usepackage{stmaryrd}          % 更更多的特殊符号
+\usepackage{esint}             % 更多积分符号
+\usepackage{extarrows}         % 提供在箭头上下写字的命令
+\usepackage{enumerate}         % 带序号列表环境
+\usepackage{tikz}              % tikz 绘图环境
+\usepackage{tikz-3dplot}       % 一个简单的 tikz 3d 绘图宏包
+\usepackage{tikz-cd}           % 基于 tikz 的交换图表绘制工具
+\usepackage{xcolor}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{booktabs} % 提供更好的表格线
+\geometry{a4paper, margin=2cm}
+\usepackage[all,cmtip]{xy}     % 交换图表绘制工具，命令为 \xymatrix
+\usepackage[ocgcolorlinks,linkcolor=blue]{hyperref}
+                               % 更 fancy (如带颜色，可以点击等等) 的引用
+\usepackage{cleveref}          % 更“聪明”的引用，使用此宏包，在引用一个公式/定理等时
+                               % 请使用 \cref 而非 \ref
+\usepackage[hyperref=true,backend=biber,style=alphabetic,backref=true,url=false]{biblatex}
+\setcounter{biburllcpenalty}{7000}
+\setcounter{biburlucpenalty}{8000}
+
+                               % 使用 biblatex 管理参考文献，后端采用 biber，取代
+                               % 古老的 natbib + bibtex，使用方法自行上网查阅
+                               % 如果需要用 natbib，请自行注释掉这一行然后正常使用
+\usepackage{bm}                % 为所有数学字体添加粗体，命令 \bm{abcd}
+\usepackage{quiver}
+\newcommand{\spade}{\ensuremath{\spadesuit}}
+\newcommand{\heart}{\textcolor{red}{\ensuremath{\heartsuit}}}
+\renewcommand{\diamond}{\textcolor{red}{\ensuremath{\diamondsuit}}}
+\newcommand{\club}{\ensuremath{\clubsuit}}
+
+% 竖向排列花色的命令
+\newcommand{\verticalhand}[4]{%
+    \begin{tabular}{l}
+    \spade\ #1 \\
+    \heart\ #2 \\
+    \diamond\ #3 \\
+    \club\ #4 \\
+    \end{tabular}%
+}
+
+\newcommand{\bridge}[8]%N,E,S,W,局况,定约,庄家,首攻
+{
+    \begin{center}
+    \begin{tikzpicture}[scale=0.7]
+        % 牌桌
+        \draw[fill=orange!20, rounded corners=5pt] (0,0) rectangle (4,4);
+        \node[align=center] at (2,2) {\textbf{#5}};
+        
+        % 北家 - 竖向排列花色
+        \node[draw, fill=blue!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (2,7) 
+            {\textbf{N} \\ \footnotesize #1};
+        
+        % 东家 - 竖向排列花色
+        \node[draw, fill=red!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (7,2) 
+            {\textbf{E} \\ \footnotesize #2};
+        
+        % 南家 - 竖向排列花色
+        \node[draw, fill=green!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (2,-3) 
+            {\textbf{S} \\ \footnotesize #3};
+        
+        % 西家 - 竖向排列花色
+        \node[draw, fill=yellow!5, rounded corners=3pt, minimum width=3cm, minimum height=2.5cm, align=center] at (-3,2) 
+            {\textbf{W} \\ \footnotesize #4};
+        
+        % 移除了所有箭头
+        
+        % 信息
+        \node[draw, fill=white, rounded corners=3pt, align=center] at (2,-5.5) 
+            {\footnotesize \textbf{定约: #6} \quad \textbf{庄家: #7} \quad \textbf{首攻: #8}};
+    \end{tikzpicture}
+    \end{center}
+}%输入整桌牌例\bridge请用\verticalhand输入牌
+\newcommand{\bridgesinglesuit}[6]
+{
+    \begin{center}
+    \begin{tikzpicture}[scale=0.7]
+        % 牌桌
+        \draw[fill=orange!20, rounded corners=5pt] (0,1) rectangle (4,3);
+        \node[align=center] at (2,2) {\textbf{#6}};
+        
+        % 北家 - 竖向排列花色
+        \node[draw, fill=blue!5, rounded corners=3pt, minimum width=3cm, minimum height=1cm, align=center] at (2,5) 
+            {\textbf{N} \\ \footnotesize #1 #2};
+        
+        % 东家 - 竖向排列花色
+        \node[draw, fill=red!5, rounded corners=3pt, minimum width=3cm, minimum height=1cm, align=center] at (7,2) 
+            {\textbf{E} \\ \footnotesize #1 #3};
+        
+        % 南家 - 竖向排列花色
+        \node[draw, fill=green!5, rounded corners=3pt, minimum width=3cm, minimum height=1cm, align=center] at (2,-1) 
+            {\textbf{S} \\ \footnotesize #1 #4};
+        
+        % 西家 - 竖向排列花色
+        \node[draw, fill=yellow!5, rounded corners=3pt, minimum width=3cm, minimum height=1cm, align=center] at (-3,2) 
+            {\textbf{W} \\ \footnotesize #1 #5};
+        
+    \end{tikzpicture}
+    \end{center}
+}
+\newenvironment{biddingtwo}[1][c]{% 可选参数对齐方式，默认居中
+    \begin{tabular}{>{\bfseries}l #1}
+    \toprule
+    \textbf{S} & \textbf{N} \\
+    \midrule
+}{%
+    \bottomrule
+    \end{tabular}
+}
+
+% 叫牌进程环境 - 四列（有争叫）
+\newenvironment{biddingfour}[1][c]{% 可选参数对齐方式，默认居中
+    \begin{tabular}{>{\bfseries}l #1 #1 #1}
+    \toprule
+    \textbf{W} & \textbf{N} & \textbf{E} & \textbf{S} \\
+    \midrule
+}{%
+    \bottomrule
+    \end{tabular}
+}
+% 完整的桥牌牌例环境，包含叫牌进程
+\newcommand{\fullbridge}[9]{% N,E,S,W,局况,定约,庄家,首攻,叫牌类型(2或4)
+    \begin{center}
+    \begin{tabular}{@{}l@{\hspace{2cm}}l@{}}
+    % 牌例部分
+    \begin{tikzpicture}[scale=0.6]
+        % 牌桌
+        \draw[fill=orange!20, rounded corners=5pt] (0,0) rectangle (4,4);
+        \node[align=center] at (2,2) {#5};
+        
+        % 四家牌
+        \node[draw, fill=blue!5, rounded corners=3pt, minimum width=2.8cm, minimum height=2.5cm, align=center] at (2,7) 
+            {\textbf{N} \\ \footnotesize #1};
+        \node[draw, fill=red!5, rounded corners=3pt, minimum width=2.8cm, minimum height=2.5cm, align=center] at (7,2) 
+            {\textbf{E} \\ \footnotesize #2};
+        \node[draw, fill=green!5, rounded corners=3pt, minimum width=2.8cm, minimum height=2.5cm, align=center] at (2,-3) 
+            {\textbf{S} \\ \footnotesize #3};
+        \node[draw, fill=yellow!5, rounded corners=3pt, minimum width=2.8cm, minimum height=2.5cm, align=center] at (-3,2) 
+            {\textbf{W} \\ \footnotesize #4};
+        
+        % 信息
+        \node[draw, fill=white, rounded corners=3pt, align=center] at (2,-6) 
+            {\footnotesize \textbf{定约: #6} \quad \textbf{庄家: #7} \quad \textbf{首攻: #8}};
+    \end{tikzpicture}
+    &
+    % 叫牌进程部分
+    \raisebox{4.2cm}{%
+    \begin{minipage}{0.4\textwidth}
+    \centering
+    \textbf{叫牌进程}\\[0.5em]
+    #9
+    \end{minipage}%
+    }
+    \end{tabular}
+    \end{center}
+    \vspace{1em}
+}
+%\addbibresource{ref.bib}
+%\DeclareLabelalphaTemplate{
+%  \labelelement{
+%    \field{label}
+%  }
+%}
+
+%==============================%
+
+%==============================%
+% 定义封面样式，请将 XX 替换为 %
+% 具体的课程名和人名           %
+%------------------------------%
+\title{\textbf{致远桥协桥牌讲义}}
+\author{致远桥协}
+\date{2025 年 9 月 24 日}                         
+%==============================%
+\setcounter{tocdepth}{4}
+\linespread{1.5}
+
+\begin{document}
+\maketitle
+\setcounter{tocdepth}{2}
+\tableofcontents
+\setcounter{tocdepth}{4}
+\subsection{前言}
+讲义的作者只是一个桥牌爱好者，本讲义主要作用是为了求真书院同学在半个学期内学会桥牌，参加清华大学桥牌马杯训练，因此有些地方可能不是很严谨.
+如有疑问或纠错，请及时联系作者。
+
+希望你在桥牌中感受快乐，享受与同伴之间配合默契的愉悦感。祝您好运！
+\subsection{推荐桥牌软件}
+1. 新睿桥牌: 单机桥牌平台，每天免费12副牌(30元会员即可免费很多副牌，一般一天打不满)，叫牌含义可以通过点击查看，只需要会坐庄就能获得不错的排名，非常适合不会叫牌的新人入门。
+
+2. 桥友圈: 国内最大的联机桥牌平台，求真线上训练一般使用此软件。需要会叫牌。
+
+3. BridgeBaseOnline: 涵盖了前两个软件的内容，全球的桥牌平台，不要在没有搭档的时候在里面找随机搭档打牌。里面有玩玩牌，可以看到叫牌含义，体系略有不同且牌有点怪。仍然是很好的新人入门软件。
+\include{第一讲}
+%==============================%
+%           正文内容           %
+%------------------------------%
+
+%\renewcommand\bibname{参考文献}
+%\printbibliography{}% 打印参考文献
+\end{document}

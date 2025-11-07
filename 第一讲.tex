@@ -1,0 +1,625 @@
+\section{桥牌规则介绍}
+这章讲解基本的桥牌规则，按照流程依次介绍每部分的规则。根据此章中的流程即可进行你的第一次桥牌。
+对于新人，积分规则可以无视，仅在最后打完牌之后再计算得分。
+
+(以下内容由AI生成)
+桥牌是由4名玩家使用一副标准52张扑克牌进行的回合制纸牌游戏。玩家分成两对搭档，相对而坐。
+
+\subsection{基本规则}
+\begin{itemize}
+    \item 牌面大小顺序：A > K > Q > J > 10 > ... > 2
+    \item 花色等级（从高到低）：\textbf{无将（NT）} > $\spadesuit$\textbf{黑桃} > $\heartsuit$\textbf{红心} > $\diamondsuit$\textbf{方块} > $\clubsuit$\textbf{梅花}
+    \item 每副牌共13墩，基本目标为赢得至少6+定约阶数的墩数
+\end{itemize}
+
+\subsection{游戏流程}
+\subsubsection{叫牌阶段}
+\begin{enumerate}
+    \item 由发牌人开始顺时针竞叫
+    \item 叫牌阶数范围：1至7阶（表示需要赢得6+阶数的墩数）
+    \item 定约比较规则：
+    \begin{itemize}
+        \item 先比较阶数：阶数高的定约更大
+        \item 同阶时比较花色：无将 > $\spadesuit$黑桃 > $\heartsuit$红心 > $\diamondsuit$方块 > $\clubsuit$梅花
+        \item 例：1$\spadesuit$ > 1$\heartsuit$，但2$\clubsuit$ > 1$\spadesuit$
+    \end{itemize}
+    
+    \item 特殊叫品：
+    \begin{itemize}
+        \item \textbf{不叫（Pass）}：放弃当前叫牌权利
+        \item \textbf{加倍（Double）}：当对方叫出最终定约时，可叫"加倍"使得分翻倍
+        \item \textbf{再加倍（Redouble）}：被加倍后，定约方叫"再加倍"使得分再次翻倍
+        \item 加倍/再加倍后仍可继续正常叫牌
+    \end{itemize}
+    
+    \item 叫牌结束条件：连续三家不叫（且非首轮叫牌），此时最后一个\textbf{定约}和在此之后的\textbf{加倍（再加倍）}为最终的定约。
+\end{enumerate}
+
+\subsubsection{打牌阶段}
+\textbf{准备与首攻}
+\begin{itemize}
+    \item 确定庄家：最终定约方首先叫出定约花色（或无将）的玩家成为庄家
+    \item 确定明手：庄家的搭档成为明手，在首攻后其牌将摊开在桌面上
+    \item 首攻权：庄家的左手方（下家）获得首攻权，打出第一张牌
+    \item 明手亮牌：首攻后，明手将手中所有牌按花色和大小排列亮出
+\end{itemize}
+
+\textbf{打牌顺序与规则}
+\begin{enumerate}
+    \item 打牌顺序：顺时针进行，从首攻玩家开始
+    \item 跟牌规则：
+    \begin{itemize}
+        \item 必须优先跟出与首攻相同花色的牌（如有）
+        \item 如果无法跟出同花色牌，可以选择：
+        \begin{enumerate}
+            \item \textbf{将吃}：打出将牌（定约花色），此时将牌大于任何其他花色的牌
+            \item \textbf{垫牌}：打出其他花色牌，垫牌不能赢墩
+        \end{enumerate}
+    \end{itemize}
+    
+    \item 赢墩判定：
+    \begin{itemize}
+        \item 如果该墩无将牌：同花色中牌点最大的玩家赢得该墩
+        \item 如果该墩有将牌：最大的将牌赢得该墩
+        \item 将牌大小比较：将牌花色内按正常牌点比较（A最大，2最小）
+    \end{itemize}
+    
+    \item 赢墩后的操作：
+    \begin{itemize}
+        \item 每打完一轮牌，所有人都应将自己打出的牌面向下放置在面前
+        \item 赢墩摆放方式：己方赢墩竖放，对方赢墩横放，便于计算
+        \item 赢得该墩的玩家获得下一墩的首攻权
+    \end{itemize}
+\end{enumerate}
+
+\textbf{将牌、跟牌与垫牌的优先级}
+\begin{itemize}
+    \item \textbf{将牌（王牌）}：定约指定的花色为将牌，具有最高权力
+    \begin{itemize}
+        \item 将牌 > 任何其他花色的跟牌
+        \item 将牌之间比较大小：A > K > Q > ... > 2
+    \end{itemize}
+    
+    \item \textbf{跟牌}：与首攻同花色的牌
+    \begin{itemize}
+        \item 必须优先跟出（如有）
+        \item 跟牌之间比较大小：A > K > Q > ... > 2
+    \end{itemize}
+    
+    \item \textbf{垫牌}：无法跟牌且不将吃时打出的其他花色牌
+    \begin{itemize}
+        \item 垫牌不能赢墩
+        \item 垫牌大小无关紧要，但通常先出小牌保留大牌
+    \end{itemize}
+\end{itemize}
+
+\textbf{}{特殊情况的处理}
+\begin{itemize}
+    \item \textbf{无将定约}：没有将牌花色，只能跟牌或垫牌
+    \item \textbf{缺门}：没有首攻花色的牌，可选择将吃或垫牌
+    \item \textbf{越序出牌}：违规，通常需要收回并可能受到罚分
+    \item \textbf{藏牌}：有首攻花色但未跟出，严重违规，对方可能获得罚分
+\end{itemize}
+
+\subsection{计分方式*}
+
+\subsubsection{得分判定}
+\begin{itemize}
+    \item \textbf{定约方得分}：完成或超额完成定约时，定约方得分
+    \item \textbf{防守方得分}：定约方未完成定约时，防守方获得罚分
+    \item \textbf{局况}：每副牌有固定的局况（无局或有局），影响奖分和罚分
+\end{itemize}
+
+\subsubsection{墩分计算}
+\begin{itemize}
+    \item \textbf{未加倍定约}：
+    \begin{itemize}
+        \item $\clubsuit$梅花/$\diamondsuit$方块：每阶20分
+        \item $\heartsuit$红心/$\spadesuit$黑桃：每阶30分
+        \item 无将（NT）：第一阶40分，后续每阶30分
+    \end{itemize}
+    
+    \item \textbf{加倍定约}：墩分×2
+    \item \textbf{再加倍定约}：墩分×4
+\end{itemize}
+
+\subsubsection{成局判断}
+\begin{itemize}
+    \item \textbf{未成局定约}：定约墩分低于100分（如：2$\spadesuit$=60分，3$\clubsuit$=60分）
+    \item \textbf{成局定约}：定约墩分达到或超过100分
+    \begin{itemize}
+        \item 3无将（3NT）= 100分（40+30+30）
+        \item 4$\heartsuit$/4$\spadesuit$ = 120分（4×30）
+        \item 5$\clubsuit$/5$\diamondsuit$ = 100分（5×20）
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{超墩计算}
+\begin{itemize}
+    \item \textbf{未加倍定约}：超墩分数与正常墩分相同
+    \begin{itemize}
+        \item 高花/无将：每超墩30分
+        \item 低花：每超墩20分
+    \end{itemize}
+    
+    \item \textbf{加倍定约}：
+    \begin{itemize}
+        \item 无局方：每超墩100分
+        \item 有局方：每超墩200分
+    \end{itemize}
+    
+    \item \textbf{再加倍定约}：
+    \begin{itemize}
+        \item 无局方：每超墩200分
+        \item 有局方：每超墩400分
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{奖分计算}
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{奖分类别} & \textbf{条件} & \textbf{无局方} & \textbf{有局方} \\
+\hline
+未成局奖分 & 墩分<100 & 50分 & 50分 \\
+\hline
+成局奖分 & 墩分≥100 & 300分 & 500分 \\
+\hline
+小满贯奖分 & 完成6阶定约 & 500分 & 750分 \\
+\hline
+大满贯奖分 & 完成7阶定约 & 1000分 & 1500分 \\
+\hline
+加倍奖分 & 任何加倍定约 & \multicolumn{2}{c|}{50分} \\
+\hline
+再加倍奖分 & 任何再加倍定约 & \multicolumn{2}{c|}{100分} \\
+\hline
+\end{tabular}
+\end{center}
+
+\subsubsection{宕墩罚分}
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{情况} & \textbf{宕墩数} & \textbf{无局方} & \textbf{有局方} \\
+\hline
+未加倍 & 第1墩 & 50分 & 100分 \\
+\cline{2-4}
+ & 第2、3墩 & 每墩50分 & 每墩100分 \\
+\cline{2-4}
+ & 第4墩及以后 & 每墩50分 & 每墩100分 \\
+\hline
+加倍 & 第1墩 & 100分 & 200分 \\
+\cline{2-4}
+ & 第2、3墩 & 每墩200分 & 每墩300分 \\
+\cline{2-4}
+ & 第4墩及以后 & 每墩300分 & 每墩300分 \\
+\hline
+再加倍 & 第1墩 & 200分 & 400分 \\
+\cline{2-4}
+ & 第2、3墩 & 每墩400分 & 每墩600分 \\
+\cline{2-4}
+ & 第4墩及以后 & 每墩600分 & 每墩600分 \\
+\hline
+\end{tabular}
+\end{center}
+
+\subsubsection{计分示例}
+\begin{itemize}
+    \item \textbf{示例1}：无局方完成3NT定约（正好9墩）
+    \begin{itemize}
+        \item 墩分：40+30+30=100分
+        \item 奖分：成局奖分300分
+        \item 总分：400分
+    \end{itemize}
+    
+    \item \textbf{示例2}：有局方完成4$\heartsuit$加倍定约，超一墩
+    \begin{itemize}
+        \item 墩分：4×30×2=240分
+        \item 超墩：200分（有局方加倍超墩）
+        \item 奖分：成局奖分500分+加倍奖分50分
+        \item 总分：240+200+500+50=990分
+    \end{itemize}
+    
+    \item \textbf{示例3}：无局方6$\spadesuit$小满贯定约
+    \begin{itemize}
+        \item 墩分：6×30=180分
+        \item 奖分：成局奖分300分+小满贯奖分500分
+        \item 总分：180+300+500=980分
+    \end{itemize}
+    
+    \item \textbf{示例4}：有局方4$\heartsuit$定约宕二墩
+    \begin{itemize}
+        \item 防守方得分：100+100=200分
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{计分注意事项}
+\begin{itemize}
+    \item 墩分必须达到100分才算成局，与叫牌阶数无关（4$\clubsuit$不成局，而3NT成局）
+    \item 奖分可以累计（如成局奖分+满贯奖分+加倍奖分）
+    \item 超墩分数不计入成局判断，只计入总分
+    \item 局况是固定的，按每副牌预先规定
+\end{itemize}
+\section{基础坐庄}
+不论新手还是老手，坐庄总是常学常新。
+\begin{center}
+\textbf{记住：好的坐庄始于好的计划！每次首攻后都应暂停思考，制定完整的打牌路线。}
+\end{center}
+\subsection{赢墩来源}
+(本章的小标题和紧随其后的简单介绍由AI生成)本节中，我们讲解最基本的赢墩方法。
+
+坐庄的首要任务是计算赢墩来源，制定打牌计划。主要赢墩方法包括：
+
+\subsubsection{大牌赢墩}
+\begin{itemize}
+    \item \textbf{Ace赢墩}：A是确定的赢墩，通常先兑现
+    \item \textbf{大牌连张}：AKQ、KQJ等连张可以连续赢墩
+    \item \textbf{保护性大牌}：K在A后面、Q在AK后面等保护位置
+\end{itemize}
+其中A和包含A的所有大牌连张统称为快速赢墩。
+\bridge{\verticalhand{A K Q}{A 10 5}{K Q 8}{J 10 9 3}}{\verticalhand{-}{-}{-}{-}}{\verticalhand{5 4 3 2}{K J 3}{A 2}{K Q 8 2}}{\verticalhand{-}{-}{-}{-}}{例2.1.1}{-}{-}{-}
+这手牌有3个\spade 快速赢墩, 2个\heart 快速赢墩, 3个\diamond 快速赢墩, 没有\club 快速赢墩, 但将\club A顶出之后有3个大牌赢墩。
+\subsubsection{长套赢墩}
+\begin{itemize}
+    \item \textbf{建立长套}：通过兑现大牌让长套中的小牌成为赢墩
+    \item \textbf{安全打法}：在确定每一个花色需要取得的墩数之后采取获得这个墩数概率最高的打法
+\end{itemize}
+安全打法是坐庄的一个基本功，我们将在之后的章节中简单介绍。想要深入学习桥牌的新同学可以自行查找资料。（或者作为组合/概率的练习题）\\
+我们看如下几个例子：
+\bridgesinglesuit{\spade}{AKQ952}{T3}{87}{J64}{例2.1.2}
+在这副牌中，N兑现\spade AKQ之后对手将没有黑桃，从而\spade 952将会获得3墩，NS在\spade 上总共获得6墩。从这个例子中能看到有一个很长的将牌配合，将对方将牌清光之后剩余的将牌将会很好的控制短套的输墩。
+
+\bridgesinglesuit{\heart}{AT962}{KQ3}{J8}{754}{例2.1.3}
+这副牌中，N送出两墩牌后兑现\heart A后，两个防守家均没有\heart，从而N的第4张和第5张\heart 将会是赢墩。
+\subsubsection{将吃赢墩}
+\begin{itemize}
+    \item \textbf{短将牌将吃}：将牌较短的一方可以利用将吃增加赢墩
+    \item \textbf{交叉将吃}：庄家和明手互相将吃不同花色。交叉将吃之前需先拔掉边花的赢墩防止兑现边花赢墩时反被将吃。
+    \item \textbf{反明手打法}：更长的将牌方进行多次将吃，从而将短将牌方变为长将牌方，获得额外的将吃赢墩
+\end{itemize}
+将吃赢墩的重要性体现在将牌在除了本来已有的长套赢墩之外通过将吃处理边花(有将定约中非将牌的花色称为边花)的输张，获得额外的赢墩。
+\bridge{\verticalhand{A K Q}{A 10 5}{K Q 8}{J 10 9 3}}{\verticalhand{J 10 8 6}{Q 7 6 4 2}{J 4}{6 4}}{\verticalhand{5 4 3 2}{K J 3}{A 2}{K Q 8 2}}{\verticalhand{9 7}{9 8}{10 9 7 6 5 3}{A 7 5}}{例2.1.4}{6\club}{S}{\club A}
+这手牌是例2.1.1的补全版本。S坐庄6\club 被防守方连攻两轮将牌发现将牌分布是3-2。此时将防守方将牌清光，根据之前的计算我们已经有3墩\spade，2墩\heart，3墩\diamond 和3墩\club。打成6\club 需要12墩，但目前只有11墩。我们可以用明手的将牌去将吃第四张\spade，这样我们就获得了1个额外的将吃赢墩。
+\fullbridge{\verticalhand{KQT83}{7642}{-}{AT92}}{\verticalhand{74}{AKT53}{Q86}{KQ7}}{\verticalhand{AJ962}{-}{J943}{8653}}{\verticalhand{5}{QJ98}{AKT752}{J4}}{例2.1.5 \\ EW有局}{4\spade XX}{S}{\spade5}
+{
+    \begin{biddingfour}
+        & & 1\heart & 1\spade\\
+        2\diamond & 4\spade & X & -\\
+        - & XX & = & \\
+    \end{biddingfour}
+}
+这手牌是权学长的成名之战。在首攻\spade 5之后，庄家只需拔掉\club A并重复用将牌将吃\heart 和\diamond，最后取得1墩\spade，1墩\club 和8墩将吃赢墩。
+\bridge{\verticalhand{7}{A 8}{A K J 10 2}{10 9 6 5 4}}{\verticalhand{10 8 5 4}{J 9 5 3 2}{7 6 4}{7}}{\verticalhand{A J 9 2}{K Q 7}{Q 9 8 5}{A K}}{\verticalhand{K Q 6 3}{10 6 4}{3}{Q J 8 3 2}}{例2.1.6}{7\diamond}{S}{\club 8}
+防守方做出了最优的首攻。庄家此时可以在吃进之后兑现\spade A，将吃\spade 后分别用\heart 和\diamond 回到庄家手中再次将吃\spade ，清将之后获得1墩\spade，3墩\heart，4墩\diamond，2墩\club 和3墩将吃赢墩。这就是用反明手打法获得额外赢墩，因为使用了长将牌方多次将吃。
+
+思考题：1. 为什么要用\diamond 和\heart 回到庄家手里，而不是用\club 回到庄家手里?(可以从能否清完将牌，外面牌张分布的概率和进手安全性等方面考虑)\\
+2. 在将吃\spade 时应该用什么将牌将吃?
+\subsubsection{飞牌赢墩}
+\begin{itemize}
+    \item \textbf{简单飞牌}：希望大牌在有利位置（如K在A的后面）
+    \item \textbf{双飞}：同时飞两张大牌（如AQ10飞K和J）
+    \item \textbf{深飞}：需要多次飞牌才能建立的赢墩
+\end{itemize}
+\bridgesinglesuit{\heart }{AQ}{JT98754}{62}{K3}{例2.1.7}
+从S打\heart 2到N，如果W出\heart K，则N出\heart A赢得两墩。如果W出\heart 3，N出\heart Q，E盖不上\heart K，从而让N获得两墩。
+\bridgesinglesuit{\heart }{K3}{JT98754}{62}{AQ}{例2.1.8}
+从S打\heart 2到N，如果W出\heart A，则N出\heart 3，之后\heart K会赢得一墩。如果W出\heart Q，N出\heart K将会直接获得一墩。没有大牌能盖过要飞的对方的牌也可称之为跳。如此例即为跳K。
+
+这种赢墩方式依赖于对方大牌的好分布。同时除了跳牌之外的飞牌也能够确定如果飞牌失败，将会让哪个防守方吃进的效果。这个特点可以在之后投入打法中使用。
+\bridgesinglesuit{\diamond}{AQ10}{K97}{653}{J842}{例2.1.9}
+分别从S向N的\diamond 10和\diamond Q打，在\diamond KJ都在左边时能获得3墩，两边各有一张时能获得两墩，在KJ都在右边时只能获得\diamond A一墩。
+
+思考题：三种情况分别有多少的概率发生？
+\subsubsection{练习}
+Part 1. 计算手牌中的快速赢墩，指出可能建立的大牌赢墩和长套赢墩(默认所有牌均为无将定约)
+\bridge
+    {\verticalhand{A K 8}{Q 7 3}{9 4 2}{K J 10 6}}
+    {}
+    {\verticalhand{Q 7 6 4}{A 5}{K Q 8}{A 7 5 4}}
+    {}
+    {练习2.1.1}{3NT}{S}{\heart 10}
+\bridge
+    {\verticalhand{K Q 10}{8 5 2}{A K 3}{Q 9 4 2}}
+    {}
+    {\verticalhand{A J 6 5 2}{A 10 9}{Q J 10}{A K}}
+    {}
+    {练习2.1.2}{7NT}{S}{\diamond 2}
+\bridge
+    {\verticalhand{K J 6 5}{A 9 6 5}{Q 10}{A J 3}}
+    {}
+    {\verticalhand{Q 7 3}{J 7 4 3 2}{A 6}{K 8 7 2}}
+    {}
+    {练习2.1.3}{3NT}{S}{\spade 10}
+Part 2. 写出可能创造出额外赢墩的将吃方式(包含利用将吃树立长套)
+\bridge{\verticalhand{A 7 6 2}{9}{K Q 8}{J 10 9 3 2}}{}{\verticalhand{8}{A K 5 3}{A J 9 6 4 2}{8 5}}{}{练习2.1.4}{5\diamond}{S}{\spade K}
+\bridge{\verticalhand{Q J 9 6 2}{A}{J T 9 3}{Q 7 6}}{}{\verticalhand{A K 10}{J 8 4 3}{K Q 2}{A J 9 4}}{}{练习2.1.5}{6\spade}{S}{\heart K}
+Part 3. 写出下列牌张分布下飞牌的赢墩数分布和概率\\
+双飞J,10
+\bridgesinglesuit{\club}{A J 10}{}{4 3 2}{}{练习2.1.6}
+双飞10
+\bridgesinglesuit{\diamond}{A K 10}{}{4 3 2}{}{练习2.1.7}
+双跳对方的A和Q
+\bridgesinglesuit{\heart}{K J 10 3}{}{7 6}{}{练习2.1.8}
+双跳对方的A和J
+\bridgesinglesuit{\spade}{K Q 10}{}{7 5 3}{}{练习2.1.9}
+练习2.1.10*: 给出从练习2.1.1到练习2.1.5的打牌计划(可以看完后两节之后再来思考)
+\subsection{无将坐庄}
+(本段绝大部分由AI生成，牌例与分析出自编者，建议前面部分快速阅读)无将定约坐庄需要系统性的思考过程，以下是关键步骤：\\
+\textbf{省流}：
+\begin{itemize}
+    \item 首攻之后不要急着出牌，阅读对方的首攻获得对方信号信息，结合自己和明手的牌开始计划坐庄
+    \item 计划坐庄时先计算快速赢墩，然后考虑距离打成定约所差的赢墩可以通过哪些方式建立
+    \item 在考虑赢墩问题后考虑较弱花色的止张，如果有对方击穿这门花色直接打宕的威胁，需要考虑忍让从而切断对方进手或者在建立长套时规避危险方
+    \item 考虑建立赢墩时规划最优的路线，尽量照顾更多的可能性
+    \item 检查你的进手情况，确保最后建立的赢墩不会因缺少进手而无法兑现
+    \item 根据对方后续的跟牌随时调整你的计划
+\end{itemize}
+\subsubsection{首攻后的思考暂停}
+\begin{itemize}
+    \item \textbf{不要立即出牌}：首攻后，花30-60秒制定完整计划
+    \item \textbf{分析首攻意图}：根据对手首攻信号判断首攻是长套第四张、连接张还是其他情形
+    \item \textbf{观察明手牌}：结合明手牌重新评估定约前景，寻找当前重要的问题如止张情况，危险防守方和潜在赢墩等。
+\end{itemize}
+在首攻后，应根据下面列出的步骤逐一思考，制定打牌计划。
+\subsubsection{寻找赢墩来源}
+
+\textbf{赢墩计算}
+\begin{itemize}
+    \item \textbf{计算快速赢墩}：根据之前的所学计算快速赢墩
+    \item \textbf{大牌赢墩潜力}：计算大牌分布对应的可能发展的赢墩数，通常和飞牌赢墩数一同计算
+    \item \textbf{长套赢墩潜力}：计算每个长套可能发展的赢墩数和发展对应赢墩数的概率
+    \item \textbf{飞牌机会}：识别可能的飞牌位置和飞牌对应的概率
+    \item \textbf{目标对比}：对比现有赢墩与定约所需墩数，根据差距思考建立赢墩的概率最高的打法。(注意与建立赢墩的期望之间的区别)
+\end{itemize}
+
+\textbf{Note: 长套赢墩的建立}
+\begin{itemize}
+    \item \textbf{长度优势}：通常需要考虑至少5张以上的长套，4-4配合的长套和4-3配合的好套。
+    \item \textbf{建立方法}：
+    \begin{enumerate}
+        \item 兑现大牌逼出对方的控制张
+        \item 让对方赢得一些墩后，剩余小牌成为赢墩
+        \item 利用飞牌建立赢墩
+    \end{enumerate}
+    注意需要有足够的进手张来兑现建立的赢墩。
+    \item \textbf{计算成本}：建立长套需要付出的输墩数
+\end{itemize}
+
+\subsubsection{确定最优打法顺序}
+
+\textbf{进手张管理}
+\begin{itemize}
+    \item \textbf{计算进手}：明手和庄家各需要多少进手张
+    \item \textbf{保护关键进手}：避免被防守方攻击关键进手张
+\end{itemize}
+
+\textbf{打牌顺序原则}
+\begin{itemize}
+    \item \textbf{安全第一}：确保定约完成的前提下争取超墩
+    \item \textbf{建立长套优先}：通常先建立长套花色
+    \item \textbf{选择最优路线}：选取一条结合了多种成功方法的打牌路线
+    \item \textbf{规避危险}：避免过早动危险花色，在飞牌时优先考虑飞危险方
+\end{itemize}
+
+\textbf{典型打牌路线}
+\begin{enumerate}
+    \item 兑现安全的快速赢墩
+    \item 阅读对方的信号，结合叫牌判断牌张分布
+    \item 建立最有希望的长套
+    \item 兑现建立的赢墩
+    \item 处理剩余问题
+\end{enumerate}
+
+\subsubsection{忍让战术的应用}
+忍让战术一般在首攻时发现对方攻击了你最薄弱的花色时使用，希望能够通过切断对方这门花色的联通防止对方立刻击宕你的定约。
+
+\textbf{忍让的目的}：防止对方建立和兑现长套，消耗危险方的进手张，为自己争取建立赢墩的时间。
+
+\textbf{忍让的时机}：当对方攻击你的薄弱花色且危险方的进手较少时，若不会危及定约完成则可以考虑忍让。如果有其他花色更加薄弱(甚至只要换攻就会立刻打宕定约)则不建议忍让。
+
+\textbf{忍让技巧}：
+\begin{itemize}
+    \item \textbf{计算分布}：计算对方的牌张分部，选择最合适的时机吃进，让对方此时要么缺少打宕所需赢墩要么失去这门花色的联通
+    \item \textbf{部分忍让}：消耗短套方的小牌，使短套方只剩下大牌，使对方阻塞
+\end{itemize}
+
+\subsubsection{规避危险防守方}
+一般配合忍让战术，防止危险的防守方上手后迅速击穿一门花色或者兑现快速赢墩立刻击宕定约。
+
+\textbf{识别危险方}
+有以下情形的防守方通常是危险方：
+\begin{itemize}
+    \item \textbf{拥有快速赢墩}：一旦上手，就可以兑现很多快速赢墩使定约岌岌可危
+    \item \textbf{可以攻击止张}：上手之后可以从他手中攻击你的止张，使止张失效
+    \item \textbf{技术水平}：考虑防守方的技术水平，若水平特别好则可以考虑规避。
+\end{itemize}
+
+\textbf{规避方法}
+\begin{itemize}
+    \item \textbf{忍让战术}：切断进手和联通，不让危险方获得出牌权
+    \item \textbf{飞牌方向}：选择飞危险方的大牌，不让他获得进手
+    \item \textbf{投入打法}：故意送墩给安全方，使他不得不攻击同伴的长套或使我方的长套更轻松地建立(强迫安全方送墩)
+    \item \textbf{紧逼目标}：在残局中紧逼危险方，逼迫他垫掉能够击宕定约的长套从而使定约安全完成
+\end{itemize}
+
+\subsubsection{读牌与调整}
+
+\textbf{信号分析}
+\begin{itemize}
+    \item \textbf{态度信号}：欢迎或不欢迎继续出该花色，读取防守方大牌的分布，计算他们的点力
+    \item \textbf{张数信号}：显示在该花色中的张数，经典的比如无将的长套攻第四张的信息
+    \item \textbf{花色选择信号}：指示转攻其他花色
+\end{itemize}
+
+\textbf{牌型推断}
+\begin{itemize}
+    \item \textbf{叫牌信息}：结合叫牌推断牌型分布和大牌分布
+    \item \textbf{首攻分析}：通过首攻推断单套的分布，从而推断整手牌的分布
+    \item \textbf{出牌模式}：通过后续出牌确认推断或及时调整分布判断
+    \item \textbf{概率计算}：结合数学概率调整打法
+\end{itemize}
+
+\textbf{计划调整}：
+好的计划应照顾最多的情况，如果遇到路线失效或者对方牌张出现极端分布，需要及时调整计划：
+\begin{itemize}
+    \item \textbf{灵活应变}：根据实际分布调整原计划，寻找额外机会补救
+    \item \textbf{备用路线}：准备替代的打牌路线或者使用骗招诱骗对方失误
+    \item \textbf{时机把握}：在关键时刻做出正确决策，勇于承担责任
+\end{itemize}
+
+\subsubsection{总结}
+
+无将坐庄是一门需要系统思考和实践经验的艺术。成功的坐庄依赖于：
+
+\begin{itemize}
+    \item \textbf{系统性思考}：按步骤分析牌局
+    \item \textbf{灵活性}：根据实际情况调整计划
+    \item \textbf{读牌能力}：通过信号和出牌推断分布
+    \item \textbf{时机把握}：在正确的时间做正确的事情
+    \item \textbf{经验积累}：通过大量练习提高水平
+\end{itemize}
+
+记住：\textbf{好的坐庄始于好的计划！} 每次首攻后都应该暂停思考，制定完整的打牌路线，这样才能在复杂的牌局中做出最佳决策。
+\subsubsection{牌例介绍}
+\bridge{\verticalhand{A J 9 4}{6 4 3}{5 2}{Q J 10 4}}{\verticalhand{7 5}{A 9 5 2}{Q 8}{K 9 8 5 2}}{\verticalhand{K 10 3}{K Q J 7}{A 6 4}{A 7 6}}{\verticalhand{Q 8 6 2}{10 8}{K J 10 9 7 3}{3}}{例2.2.1}{3NT}{S}{\diamond J}
+首先这手牌适合对\diamond 进行忍让，因为\diamond 是最薄弱的花色，而且转攻其他花色不会立刻导致定约的击宕，反而有助于定约做成。
+现在防守方连打三张\diamond，从而一旦丢失边花的任何一墩，防守方都有可能立刻拔到两墩\diamond ，从而防守方获得5墩，定约被立刻打宕。
+
+在E用\diamond Q超吃并回出\diamond 8，W再用\diamond K接并打出\diamond 3。庄家让明手垫去一张\heart。E在第三轮\diamond 上垫掉了一张\club，从而庄家判断出\diamond 的分布是6-2。此时庄家需要思考赢墩来源。
+庄家目前有1墩\diamond，1墩\club，2墩\spade，没有\heart 快速赢墩。首先如果W有\heart A，那么庄家必须获得4墩\spade 和4墩\club。当然如果E有\heart A，那么庄家会有一些额外机会。庄家应该优先处理哪个花色？
+
+在吃进以后庄家应该先处理\spade，因为只有\spade 可以对W飞牌，飞丢了之后不一定会立刻定约被击宕，而且飞\spade 可以为明手创造更多进手飞\club。在连续飞中\spade 之后庄家发现W是\spade Q862，且E又垫了两个\heart 。此时庄家应该垫什么牌，是否应该飞\club？
+
+此时庄家为了获得4墩\club 继续飞\club 的前提已经不成立了！W已经展现了6张\diamond 和4张\spade，若他还拥有\heart A，那么此时想要达成定约需要W再持有两张\club。而E在第一次垫牌时已经垫了一张\club。诚然这种情况是可以通过飞\club 有机会获得4墩，但这样的分布E在一开始就不可能垫掉\club！
+所以若W持有\heart A，那么庄家总会因为赢墩不够而打宕定约。此时四家牌如下：
+\bridge{\verticalhand{-}{6 4}{-}{Q J 10 4}}{\verticalhand{-}{A 9}{-}{K 9 8 5}}{\verticalhand{-}{K Q J 7}{-}{A 7 6}}{\verticalhand{-}{10 8}{10 9 7}{3}}{例2.2.1}{3NT}{S}{\diamond J}
+此时能打成的情形只有：
+
+1. 希望W有单张\club K，希望能够敲下来做大4个\club
+
+2. 希望E同时持有\club K和\heart A，这样可以顶完\heart A之后顶\club K, 定约安全打成。
+
+3. 希望E在持有\heart A的同时初始持牌至多只有5张\heart，这样在顶完\heart A之后可以获得3墩\heart。\\
+对于三种情形，垫\club 6都是可以兼顾这些选择的。所以这里垫\club 是最好的选择。垫\heart 会损失第三种情形的情况。在垫掉\club 6之后我们应该比较打法的概率：
+先打\club A可以兼顾第一种情形和第二种情形，先顶出\heart A可以兼顾第二种情形和第三种情形。即打\club A 损失W持有\heart x\club Kx情形，顶\heart A损失W持有\heart Ax，\club K的情形。计算知前面W有16种持牌，后面只有3种。所以应该选择顶\heart A来让概率最大化。
+
+好消息是实际上两种打法都能在这个牌张分布中打成，可喜可贺。
+
+思考：在飞到\spade Q之后提前处理\heart 或\club 是否会更好？E在垫牌中如果持有\heart Axxxx和\club Kxxx能不能在\diamond 上垫\club？在\spade 上呢？
+\bridge{\verticalhand{A K}{Q J 10}{J 10 9 8 7 6 5}{A}}{\verticalhand{10 7 6}{9 8 7 6 5 4 3 2}{4 3}{-}}{\verticalhand{-}{A K}{A K Q}{9 8 7 6 5 4 3 2}}{\verticalhand{Q J 9 8 5 4 3 2}{-}{2}{K Q J 10}}{例2.2.2}{7NT}{S}{\club K}
+这是一手经典的解封大牌来兑现赢墩的例子。在首攻完\club K之后，庄家需要用N的\spade AK垫掉S的\heart AK，再用N的\heart QJ10垫掉S的\diamond AKQ，最后才能兑现到N的全部\diamond 打成定约。这手牌告诉我们当进手不充足时应采取一些特殊的打法。
+\bridge{\verticalhand{10 8 4}{Q 2}{A 9 8 6 4}{8 7 5}}{\verticalhand{Q 7 2}{A 9 6 5 4}{J}{Q 10 9 2}}{\verticalhand{A J 9 3}{K J 10}{K 7 2}{K J 3}}{\verticalhand{K 6 5}{8 7 3}{Q 10 5 3}{A 6 4}}{例2.2.3}{1NT}{S}{\diamond 3}
+1NT是最常见的部分定约之一。在进行1NT的坐庄时可能需要放弃一门花色的止张来树立7墩赢墩。在\diamond 3首攻之后E出\diamond J，这时庄家已经知道防守方\diamond 分布是4-1。因此庄家可以通过双飞\diamond Q10来树立一共4墩\diamond。庄家还有1墩\spade，因此只需要再做出两墩即可打成定约。
+最直接的方案就是顶出\heart A。于是庄家用\diamond K吃进并立刻打出\diamond 2准备双飞。此处若W上\diamond Q，庄家应放小，这样N就有\diamond A的进张来兑现\diamond。然而W选择放小，这样庄家将没有足够的进张去兑现\diamond 的全部4个赢墩。
+不过此时庄家可以转而去做\spade，因为N在\diamond 上已经获得了两个进张。庄家只需要2墩\spade，2墩\heart 和3墩\diamond 即可完成定约。此时庄家立刻从N引\spade 10进行双飞，防守方无法在\spade K和\heart A上手之后取得足够的7个赢墩，从而定约安全完成。
+
+思考：这里防守方最优的防守方法是什么？这里所没有说明的打牌路线应该是什么样的？防守方什么样的牌张分布会导致定约有危险？
+\subsubsection{练习}
+\bridge{\verticalhand{A J 9}{7 6 4 2}{K 8 4 3}{Q 9}}{}{\verticalhand{K 10 8 2}{A J 10}{A 6 2}{A 7 5}}{}{练习2.2.1}{3NT}{S}{\club 2}
+1. 首攻后明手为什么应该出\club Q?\\
+2. 假设E没有\club K，而是打出\club 4(对方使用无将小欢迎)，对方最有可能是什么\club 的分布？\\
+3. 制定你的坐庄计划。
+\fullbridge{\verticalhand{K 7 4 2}{7}{A Q 8 3}{K J 10 3}}{}{\verticalhand{A J 10}{K 9 6 5 4}{J 9}{Q 8 7}}{}{练习2.2.2\\双方有局}{3NT}{S}{\heart 10}
+{
+    \begin{biddingfour}
+        & 1\diamond & 1\heart & 2NT\\
+        - & 3NT & = &\\
+    \end{biddingfour}
+}
+E的1\heart 表示8+HCP和5张以上的\heart。若E在这里X则表示12+HCP的另外三门花色好支持或者17+HCP的强牌。在首攻\heart 10后E放\heart 2。\\
+1. 你是否要忍让？你的理由是什么？\\
+2. 假设在你吃进\heart 前防守方一直打\heart，在你吃进后你会先处理什么花色？\\
+3. 制定你的坐庄计划。
+\subsection{有将坐庄}
+(同样的，这大段还是由AI生成，AI太好用了)有将定约与无将定约在坐庄思路上有着本质的区别。在有将定约中，将牌（王牌）的存在改变了整个游戏的动态，它不仅可以用于赢墩，更重要的是可以用于控制牌局和处理输张。成功的将牌坐庄需要系统性地思考输张处理、将牌控制、时机把握和终局规划等多个方面。
+
+编者省流：\begin{enumerate}
+    \item 数输张：计算将牌输张和长将牌方边花输张的总和
+    \item 确定清将时机：如果有需要迫切处理的边花输墩，则应在尽量先清将的前提下在脱手前处理掉输墩
+    \item 确定将牌打法：用最好的将牌处理方法使将牌输墩尽量少(或者使输掉X墩将牌的概率尽量大)
+    \item 安排打牌顺序：确定清将之后的边花处理方法
+    \item 若需要终局打法(比如紧逼打法等)，则应在打牌前确定需要的终局并开始处理
+\end{enumerate}
+
+\subsubsection{第一步：计算输张}
+
+在有将定约中，最关键的初始步骤是准确计算各门花色的输张数量。一般来讲，\textbf{输张计算}是计算将牌较多的一方在边花的输张和将牌输张的总和，包含缺少顶张大牌的中间张，无法将吃且可能无法树立的长套，有被提前将吃的可能的长套。计算输张时要保守一些，考虑到最坏的可能分布，这样可以帮助你制定更安全的打牌路线。特别要注意的是，将牌花色本身也可能存在输张，特别是当对方持有将牌A或将牌歪分时。
+
+\subsubsection{第二步：评估将牌控制}
+
+将牌是定约方最强大的武器，但也需要精心管理。\textbf{将牌控制评估}包括分析将牌的长度、强度、分布以及可能的危险。你需要考虑明手和庄家各自的将牌长度，判断是否存在交叉将吃的机会；评估将牌强度，确定是否有必然的将牌输张；分析将牌分布，推测对方将牌的分配情况；以及识别将牌控制的风险，特别是当对方将牌出现极端分布时可能出现的失控局面。将牌控制是有将定约的基石，必须在整个打牌过程中保持对将牌的有效控制。
+
+(编者注：一般来讲将牌失控常发生在将牌长度不够或者遇到防守方将牌歪分，且防守方有一个边花长套可以逼迫庄家使用长将牌将吃。遇到这种情形需要仔细规划坐庄，或者利用一些无将坐庄技巧)
+
+\subsubsection{第三步：规划输张处理}
+
+处理输张是有将坐庄的核心任务，需要根据具体情况选择最合适的处理方法。\textbf{输张处理的主要方法}包括：利用长套赢墩垫掉输张，通过建立某门花色的长套来产生额外赢墩，然后用这些赢墩垫掉其他花色的输张；利用将吃处理输张，特别是当明手或庄家在某个花色缺门或很短时，可以通过将吃来消除输张；通过飞牌减少输张，在有合适结构的花色中进行飞牌，将潜在的输张转化为赢墩；以及采用终局打法投入对方，迫使对方出牌到你的嵌张结构或为你创造将吃垫牌的机会。
+
+(编者注：如果有非常急迫需要处理的输张需要在处理将牌前先处理，比如：将牌缺少较多顶张大牌，与此同时边花需要短将牌方将吃，则应尽快将吃；无控制花色有较多输张需要其他边花尽快垫牌，则应在脱手之前尽早垫牌)
+
+\subsubsection{第四步：确定将牌处理时机}
+
+将牌处理的时机选择直接影响坐庄的成败。\textbf{将牌处理时机的考量因素}包括：立即清将的必要性，当对方有立即将吃危险或者你需要快速获得将牌控制时；延迟清将的考虑，当你需要先将吃输张或建立长套时；部分清将的策略，只清除一轮或两轮将牌，保留足够的将牌用于后续控制；以及将牌保留的规划，为可能的将吃或终局打法保留必要的将牌。正确的将牌处理时机需要在控制权、时机和灵活性之间找到最佳平衡。
+
+\subsubsection{第五步：安排打牌顺序}
+
+有将定约的打牌顺序在大部分情况下相对无将简单。\textbf{打牌顺序安排的原则}包括：先处理危险花色，防止对方立即兑现他们的赢墩；合理利用将吃机会，在清将之前先将吃关键输张；建立长套的时机选择，在适当的阶段建立长套赢墩；以及进手张的规划，确保明手和庄家都有足够的进手来执行计划。打牌顺序的设计应该围绕一个中心目标：在保持控制的前提下，逐步消除输张，确保定约的完成。
+
+\subsubsection{第六步：识别危险与应对}
+
+有将定约中存在着各种潜在危险，需要提前识别并制定应对策略。\textbf{主要危险及应对方法}包括：将牌分布不均的风险，当对方将牌是4-1或5-0分布时，需要调整清将策略；对方将吃危险花色的风险，特别是当某门花色对方有缺门时；输张无法妥善处理的风险，当输张数量超过预期时；以及关键飞牌失败的风险，当重要飞牌失败可能导致定约失败时。对于这些危险，你应该提前准备备用路线，在主要计划受阻时能够及时调整。
+
+\subsubsection{第七步：终局规划}
+
+优秀的坐庄者总是提前规划终局打法。\textbf{终局规划的内容}包括：投入打法的准备，通过迫使某一对方出牌来为你创造赢墩或减少输张；紧逼打法的可能性，在残局阶段通过紧逼迫使对方犯错误；将牌终局的设计，利用将牌控制创造额外的赢墩机会；以及交叉将吃的终局，当条件适合时采用交叉将吃来最大化赢墩。终局规划应该从第一墩就开始考虑，整个坐庄过程都是为了实现一个有利的终局局面。
+
+\subsubsection{常见错误与改进建议}
+
+有将坐庄中常见的错误包括：过早清光所有将牌，导致失去对牌局的控制；忽视将牌分布的可能性，没有为异常分布做好准备；错误估计输张数量，导致定约失败；以及时机把握不当，让对方有机会兑现他们的赢墩。改进这些错误的方法包括：每次首攻后都制定完整的坐庄计划；考虑将牌的各种可能分布；保守估计输张数量；以及在打牌过程中保持灵活性，根据实际情况调整计划。
+
+\subsubsection{总结}
+
+有将定约坐庄是一门需要全面思考和精心规划的艺术。成功的坐庄依赖于准确的输张计算、明智的将牌管理、合理的打牌顺序安排以及对危险的敏锐识别。通过系统性的思考和实践经验的积累，你可以逐步提高有将坐庄的水平，在复杂的牌局中做出最佳决策，最终完成那些看似困难的定约。
+
+\subsubsection{牌例介绍}
+\bridge{\verticalhand{A 9 5 4}{K 10 3}{A 9}{J 10 8 6}}{\verticalhand{K Q 8 7 2}{6 4}{8 4 3 2}{K 7}}{\verticalhand{6}{A Q 9 8 5}{K J 10 5}{Q 9 3}}{\verticalhand{J 10 3}{J 7 2}{Q 7 6}{A 5 4 2}}{例2.3.1}{4\heart}{S}{\spade J}
+W没能做出最好的首攻小\club，否则防守方将立刻取得2墩\club 和1墩将吃，定约岌岌可危。不过现在庄家可以有非常安全的处理方法。
+通过数长将牌方的输墩可以发现庄家只有1个\diamond 输墩和2个\club 输墩，因此目标是希望将牌\heart 一墩不输，这样无需对\diamond 进行飞牌。
+
+\heart 想要一墩不输最好的打法是先后兑现\heart Q和\heart K，这样在将牌3-2，E持有4张将牌或E持有单张\heart J时将牌皆可一墩不失。若将牌实在倒霉，仍然可以通过\diamond 飞牌来试图减少一个\diamond 输墩。
+
+思考：
+
+1. 若发现将牌分布不如意，如何减少\diamond 的输张？
+
+2. 若W做出了最好的首攻又该如何坐庄？(提示：思路和上面差不多，但是若将牌分布不好需要考虑终局打法，注意到防守方在拿到3墩的同时不仅少了一张将牌还给你做大了一个\club )
+
+3. 为什么W不应该首攻\club ？
+\fullbridge{\verticalhand{K J 3 2}{J 5 4 2}{J 10 9}{J 2}}{\verticalhand{Q 9}{Q 8 6}{Q 8 7 2}{K 10 9 3}}{\verticalhand{7 6}{A K 3}{A 6 4 3}{A 8 7 6}}{\verticalhand{A 10 8 5 4}{10 9 7}{K 5}{Q 5 4}}{例2.3.2\\双方有局}{2\heart}{S}{\club 4}{
+    \begin{biddingfour}
+        - & - & - & 1\diamond \\
+        1\spade & X & - & 2\heart\\
+        =&&&\\
+    \end{biddingfour}
+}
+这是编者在新睿桥牌打的每日MP赛的一副牌。(先不要管为啥我开1\diamond 了) 由于骗到了小新让它们认为我有4张\heart，因此首攻没有攻出\heart 从而没有立刻打不成定约。
+由于\heart 长度不够，庄家没有办法确保将牌能够清完的同时保持控制，而且边花赢墩也不够多。像这样将牌也不好，边花也不好的有将情形一个比较常见的手段是先不请将，尽量快速吃到小将牌的赢墩。
+(当边花好时一种手段是先当无将打，逼迫防守方削减将牌直至将牌有控制)
+
+在首攻\club 4之后，庄家判断W应该有\club 的大牌，因此直接上\club J，在W持有\club KQ是多赚一墩。(实际上不会，有\club KQ应该首攻\club K) E果不其然盖上\club K。为了能够尽快吃到将牌赢墩，庄家选择了忍让。
+由于E的将牌结构不好，不应该从手里攻将牌，(E的视角里庄家有4张将牌，主动出将牌会给庄家额外的飞将牌的机会) 因此选择回攻\club 3。此时庄家用\club A 吃进后打出小\club 到明手的\heart 2。庄家目前已经有1墩\club，2墩\heart，1墩\diamond 和1墩将吃赢墩，还缺3墩。
+那么通过\diamond 的双飞树立赢墩就是不可避免的。N的进手不足，所以直接打出\diamond J飞牌。
+
+W在\diamond K吃进之后选择了回\diamond 5。N打\diamond 9自然的飞牌，E跟出\diamond Q之后被S的\diamond A吃进。S再打出\club，W此时若将吃，N就用\heart J超将吃，之后清两轮将牌希望\diamond 3-3分布或者\heart 3-3分布，最后一墩需要\spade 飞牌飞对。实战中小新垫\spade 5。明手小将吃之后进入到了最复杂的残局。
+实战中我选择简单打\diamond 3-3分布，很可惜并不是，被W将吃之后由于我错误的叫牌信息，W没有回\heart 击宕我的定约而是选择拔\spade A后再打一个\spade 希望同伴能够将吃。在N用\spade K砸下E的\spade Q之后，只需将吃吃到\heart J一墩，因此用将吃回手之后打出最后一张\diamond，W若用\heart Q将吃则剩下两墩大将牌，反之能吃到\heart J，定约完成。
+
+思考题：1. \heart 首攻能否击宕定约？为什么不做出这个首攻？
+
+2. 如果W在\diamond K吃进飞牌之后回\spade 4，明手应该上什么大牌？(一定是\spade K吗？)后续该如何坐庄？在https://dds.bridgewebs.com/bridgesolver/upload.htm 上尝试一下。
+
+3. 同上，如果W在\diamond K吃进飞牌后回\heart 10呢？
+
+4. 反驳最后W的错误回攻\spade A，说明为什么路线不成立
+\subsubsection{练习}
+\bridge{\verticalhand{K J 7 6}{6 4}{K Q 10}{J 9 4 3}}{}{\verticalhand{A 8 4 3 2}{A K 9 3}{7 2}{8 6}}{}{练习2.3.1}{4\spade}{S}{\spade 10}
+\bridge{\verticalhand{A J 3}{9 7 3}{5 3}{A Q 8 7 4}}{}{\verticalhand{K Q 10 7 4}{Q 8 2}{A Q J}{10 3}}{}{练习2.3.2}{3\spade}{S}{\club 6}
